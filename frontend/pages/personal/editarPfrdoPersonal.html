@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <base href="../../" />
+    <title>Editar - Personal</title>
+    <link rel="stylesheet" href="assets/styles/styles.css" />
+  </head>
+  <body>
+    <main>
+      <div class="container mt-lg mb-lg">
+        <img
+          src="assets/images/back.png"
+          alt="Voltar"
+          height="40"
+          width="40"
+          style="cursor: pointer"
+          data-action="back"
+        />
+      </div>
+
+      <div class="text-center mt-xl mb-xl"><h1>Editar personal</h1></div>
+
+      <form class="container" id="editar-personal-form">
+        <div class="form-group">
+          <label class="form-label">Nome</label>
+          <input
+            id="editar-personal-nome"
+            type="text"
+            class="form-control"
+            placeholder="Digite seu nome"
+          />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Numero do CREF</label>
+          <input
+            id="editar-personal-cref"
+            type="text"
+            class="form-control"
+            placeholder="Digite o numero do CREF"
+          />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Qual e o seu genero?</label>
+          <select id="editar-personal-genero" class="form-control"></select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Senha para confirmacao</label>
+          <input
+            id="editar-personal-senha"
+            type="password"
+            class="form-control"
+            placeholder="Digite sua senha"
+          />
+        </div>
+
+        <div id="editar-personal-status" class="status-message d-none"></div>
+
+        <div class="text-center mt-xl mb-xl">
+          <button id="editar-personal-submit" class="btn btn-primary btn-lg" type="submit">Editar</button>
+        </div>
+      </form>
+    </main>
+    <script type="module" src="js/pages/editar-personal.js"></script>
+  </body>
+</html>
